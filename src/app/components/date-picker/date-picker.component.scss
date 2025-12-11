@@ -1,0 +1,55 @@
+.date-picker-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.date-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #f8fafc;
+  padding-right: 3rem; // Make space for the icon
+  
+  &:focus {
+    outline: none;
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.2);
+    background: white;
+  }
+  
+  &.error {
+    border-color: #d32f2f;
+    background: #fff5f5;
+  }
+  
+  // Hide the default calendar picker indicator
+  &::-webkit-calendar-picker-indicator {
+    opacity: 0;
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 40px;
+  }
+}
+
+.calendar-icon {
+  position: absolute;
+  right: 12px;
+  pointer-events: none; // Let clicks pass through to the input
+  color: #64748b;
+  
+  svg {
+    display: block;
+  }
+}
+
+// When the input is focused, change the icon color
+.date-input:focus + .calendar-icon {
+  color: #1a73e8;
+}

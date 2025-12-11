@@ -1,0 +1,169 @@
+<div class="home-page">
+  <!-- Hero Section -->
+  <section class="hero-section fade-in">
+    <div class="container">
+      <h1 class="hero-title">Explore ASBL's landmark apartment projects in Hyderabad</h1>
+      <p class="hero-subtitle">Discover premium residential developments across Gachibowli, Kukatpally, Financial District and more</p>
+      <div class="hero-actions">
+        <a routerLink="/projects" class="cta-button">View all projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">🏢</div>
+          <div class="stat-value">15+</div>
+          <div class="stat-label">Landmark Projects</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-value">25+</div>
+          <div class="stat-label">Industry Awards</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">👥</div>
+          <div class="stat-value">5000+</div>
+          <div class="stat-label">Happy Families</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🌳</div>
+          <div class="stat-value">2.5M</div>
+          <div class="stat-label">Sq.ft Green Spaces</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="timeline-section">
+    <div class="container">
+      <h2>Our <span>Journey</span> of Excellence</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="year">2005</div>
+            <h3>Company Founded</h3>
+            <p>ASBL was established with a vision to create world-class residential spaces in Hyderabad.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="year">2010</div>
+            <h3>First Landmark Project</h3>
+            <p>Successfully delivered our first major residential project in Gachibowli.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="year">2015</div>
+            <h3>Expansion</h3>
+            <p>Expanded our portfolio to include commercial and mixed-use developments.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="year">2020</div>
+            <h3>Sustainability Focus</h3>
+            <p>Integrated green building practices across all new projects.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <div class="year">2023</div>
+            <h3>Industry Recognition</h3>
+            <p>Received multiple awards for innovation in sustainable construction.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Graphs Section -->
+  <section class="graphs-section">
+    <div class="container">
+      <h2>ASBL <span>Performance Insights</span></h2>
+      <div class="graphs-grid">
+        <div class="graph-card">
+          <h3>Property Value Growth</h3>
+          <canvas baseChart
+            [data]="lineChartData"
+            [options]="lineChartOptions"
+            [type]="'line'">
+          </canvas>
+        </div>
+        <div class="graph-card">
+          <h3>Sales Performance</h3>
+          <canvas baseChart
+            [data]="barChartData"
+            [options]="barChartOptions"
+            [type]="'bar'">
+          </canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section">
+    <div class="container">
+      <h2>What Our <span>Residents Say</span></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+          <div class="testimonial-content">
+            "Living in ASBL's Broadway has been a dream come true. The attention to detail and quality of construction is unmatched in Hyderabad."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">RK</div>
+            <div class="author-info">
+              <h4>Rajesh Kumar</h4>
+              <p>Broadway Resident</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+          <div class="testimonial-content">
+            "The community facilities and green spaces make our apartment feel like a resort. ASBL truly understands luxury living."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">PS</div>
+            <div class="author-info">
+              <h4>Priya Sharma</h4>
+              <p>Loft Resident</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+          <div class="testimonial-content">
+            "The location, connectivity, and amenities are perfect for our family. We couldn't have chosen a better place to live."
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">VM</div>
+            <div class="author-info">
+              <h4>Venkat Mohan</h4>
+              <p>Vertex Resident</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Find Your Dream Home?</h2>
+      <p>Explore our premium collection of apartments and schedule a visit today</p>
+      <div class="cta-buttons">
+        <a routerLink="/projects" class="cta-button primary">Browse Projects</a>
+        <a routerLink="/schedule-visit" class="cta-button secondary">Schedule Visit</a>
+      </div>
+    </div>
+  </section>
+</div>
